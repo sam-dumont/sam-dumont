@@ -4,6 +4,11 @@ Right now I run the data platform at DPG Media, the largest media group in the B
 
 Most of what I build is client work and lives in private repos. Here's the stuff I'm allowed to show you.
 
+## // SIDE PROJECTS
+
+- [Immich Memories](https://github.com/sam-dumont/immich-memories): turns an Immich photo library into short films with titles and music.
+- [claude-skills](https://github.com/sam-dumont/claude-skills): my Claude Code skills, including the one I use to keep drafts in my own voice.
+
 ## // CLOUD & DATA PLATFORMS
 
 - Merged fixes in **Apache Airflow** core: [#63266](https://github.com/apache/airflow/pull/63266) (task-state corruption) and [#62985](https://github.com/apache/airflow/pull/62985) (CloudWatch log cleanup)
